@@ -67,16 +67,6 @@
 							</children>
 						</node>							
 						<node id="Object">
-							<attribute id="MapKey" type="FixedString" value="SecretScrolls5eSpells/Patch7PAK/Public/Game/GUI/Assets/Tooltips/ItemIcons/Item_LOOT_SCROLL_BoomingBlade.DDS" />
-							<children>
-								<node id="entries">
-									<attribute id="h" type="int16" value="380" />
-									<attribute id="mipcount" type="int8" value="1" />
-									<attribute id="w" type="int16" value="380" />
-								</node>
-							</children>
-						</node>							
-						<node id="Object">
 							<attribute id="MapKey" type="FixedString" value="SecretScrolls5eSpells/Patch7PAK/Public/Game/GUI/Assets/Tooltips/ItemIcons/Item_LOOT_SCROLL_BorrowedKnowledge.DDS" />
 							<children>
 								<node id="entries">
@@ -657,16 +647,6 @@
 							</children>
 						</node>							
 						<node id="Object">
-							<attribute id="MapKey" type="FixedString" value="SecretScrolls5eSpells/Patch7PAK/Public/Game/GUI/Assets/Tooltips/ItemIcons/Item_LOOT_SCROLL_ShadowBlade.DDS" />
-							<children>
-								<node id="entries">
-									<attribute id="h" type="int16" value="380" />
-									<attribute id="mipcount" type="int8" value="1" />
-									<attribute id="w" type="int16" value="380" />
-								</node>
-							</children>
-						</node>							
-						<node id="Object">
 							<attribute id="MapKey" type="FixedString" value="SecretScrolls5eSpells/Patch7PAK/Public/Game/GUI/Assets/Tooltips/ItemIcons/Item_LOOT_SCROLL_ShadowOfMoil.DDS" />
 							<children>
 								<node id="entries">
@@ -887,16 +867,6 @@
 							</children>
 						</node>							
 						<node id="Object">
-							<attribute id="MapKey" type="FixedString" value="SecretScrolls5eSpells/Patch7PAK/Public/Game/GUI/Assets/Tooltips/ItemIcons/Item_LOOT_SCROLL_TollTheDead.DDS" />
-							<children>
-								<node id="entries">
-									<attribute id="h" type="int16" value="380" />
-									<attribute id="mipcount" type="int8" value="1" />
-									<attribute id="w" type="int16" value="380" />
-								</node>
-							</children>
-						</node>							
-						<node id="Object">
 							<attribute id="MapKey" type="FixedString" value="SecretScrolls5eSpells/Patch7PAK/Public/Game/GUI/Assets/Tooltips/ItemIcons/Item_LOOT_SCROLL_TrueSeeing.DDS" />
 							<children>
 								<node id="entries">
@@ -1028,16 +998,6 @@
 						</node>							
 						<node id="Object">
 							<attribute id="MapKey" type="FixedString" value="SecretScrolls5eSpells/Patch7PAK/Public/Game/GUI/Assets/ControllerUIIcons/items_png/Item_LOOT_SCROLL_BeastBond.DDS" />
-							<children>
-								<node id="entries">
-									<attribute id="h" type="int16" value="380" />
-									<attribute id="mipcount" type="int8" value="1" />
-									<attribute id="w" type="int16" value="380" />
-								</node>
-							</children>
-						</node>							
-						<node id="Object">
-							<attribute id="MapKey" type="FixedString" value="SecretScrolls5eSpells/Patch7PAK/Public/Game/GUI/Assets/ControllerUIIcons/items_png/Item_LOOT_SCROLL_BoomingBlade.DDS" />
 							<children>
 								<node id="entries">
 									<attribute id="h" type="int16" value="380" />
@@ -1637,16 +1597,6 @@
 							</children>
 						</node>							
 						<node id="Object">
-							<attribute id="MapKey" type="FixedString" value="SecretScrolls5eSpells/Patch7PAK/Public/Game/GUI/Assets/ControllerUIIcons/items_png/Item_LOOT_SCROLL_ShadowBlade.DDS" />
-							<children>
-								<node id="entries">
-									<attribute id="h" type="int16" value="380" />
-									<attribute id="mipcount" type="int8" value="1" />
-									<attribute id="w" type="int16" value="380" />
-								</node>
-							</children>
-						</node>							
-						<node id="Object">
 							<attribute id="MapKey" type="FixedString" value="SecretScrolls5eSpells/Patch7PAK/Public/Game/GUI/Assets/ControllerUIIcons/items_png/Item_LOOT_SCROLL_ShadowOfMoil.DDS" />
 							<children>
 								<node id="entries">
@@ -1858,16 +1808,6 @@
 						</node>							
 						<node id="Object">
 							<attribute id="MapKey" type="FixedString" value="SecretScrolls5eSpells/Patch7PAK/Public/Game/GUI/Assets/ControllerUIIcons/items_png/Item_LOOT_SCROLL_ThunderStep.DDS" />
-							<children>
-								<node id="entries">
-									<attribute id="h" type="int16" value="380" />
-									<attribute id="mipcount" type="int8" value="1" />
-									<attribute id="w" type="int16" value="380" />
-								</node>
-							</children>
-						</node>							
-						<node id="Object">
-							<attribute id="MapKey" type="FixedString" value="SecretScrolls5eSpells/Patch7PAK/Public/Game/GUI/Assets/ControllerUIIcons/items_png/Item_LOOT_SCROLL_TollTheDead.DDS" />
 							<children>
 								<node id="entries">
 									<attribute id="h" type="int16" value="380" />

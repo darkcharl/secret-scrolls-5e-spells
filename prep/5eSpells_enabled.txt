@@ -16,7 +16,6 @@ Shout_EarthTremor
 Shout_GuardianOfNature
 Shout_HolyAura
 Shout_KineticJaunt
-Shout_ShadowBlade
 Shout_SpiritShroud
 Shout_SwiftQuiver
 Shout_SwordBurst
@@ -29,7 +28,6 @@ Shout_WordOfRadiance
 Shout_ZephyrStrike
 Target_Antagonize
 Target_BeastBond
-Target_BoomingBlade
 Target_Catnap
 Target_CauseFear
 Target_Ceremony
@@ -96,7 +94,6 @@ Target_SummonElemental
 Target_SummonShadowspawn
 Target_SynapticStatic
 Target_TashasMindWhip
-Target_TollTheDead
 Target_TrueSeeing
 Target_UnseenServant
 Target_VortexWarp
