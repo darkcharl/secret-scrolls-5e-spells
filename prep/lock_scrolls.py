@@ -11,7 +11,7 @@ class SpellNotFoundException(Exception):
         self.message = msg
 
 
-def add_class_lock(xml, class_id="a865965f-501b-46e9-aa9e-4877c0e8094d"):
+def add_class_lock(xml, class_id="a865965f-501b-46e9-9eaa-7748e8c04d09"):
     scroll = xml['save']['region']['node']['children']['node']
     for action_block in scroll['children']['node']['children']['node']:
         action = action_block['attribute']
