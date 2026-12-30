@@ -6,12 +6,12 @@
 			<children>
 				<node id="GameObjects">
 					<attribute id="DisplayName" type="TranslatedString" handle="3c46207e-7273-4467-83a8-8329cc3f4780" version="1"/>
-					<attribute id="Icon" type="FixedString" value="Item_LOOT_SCROLL_WordOfRadiance"/>
+					<attribute id="Icon" type="FixedString" value="Item_LOOT_SCROLL_WordOfRadiance_5e"/>
 					<attribute id="LevelName" type="FixedString" value=""/>
 					<attribute id="MapKey" type="FixedString" value="bc547cbd-9ba0-4287-873e-d706679a2028"/>
-					<attribute id="Name" type="LSString" value="LOOT_SCROLL_WordOfRadiance"/>
+					<attribute id="Name" type="LSString" value="LOOT_SCROLL_WordOfRadiance_5e"/>
 					<attribute id="ParentTemplateId" type="FixedString" value="4ffd5c4b-4c56-4f05-a228-a33754bb1806"/>
-					<attribute id="Stats" type="FixedString" value="OBJ_Scroll_WordOfRadiance"/>
+					<attribute id="Stats" type="FixedString" value="OBJ_Scroll_WordOfRadiance_5e"/>
 					<attribute id="Type" type="FixedString" value="item"/>
 					<attribute id="_OriginalFileVersion_" type="int64" value="144115203108241810"/>
 					<children>

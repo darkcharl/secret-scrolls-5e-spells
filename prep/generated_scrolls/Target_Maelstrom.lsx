@@ -6,12 +6,12 @@
 			<children>
 				<node id="GameObjects">
 					<attribute id="DisplayName" type="TranslatedString" handle="0806797f-cf91-4816-a74d-3c10d57422d0" version="1"/>
-					<attribute id="Icon" type="FixedString" value="Item_LOOT_SCROLL_Maelstrom"/>
+					<attribute id="Icon" type="FixedString" value="Item_LOOT_SCROLL_Maelstrom_5e"/>
 					<attribute id="LevelName" type="FixedString" value=""/>
 					<attribute id="MapKey" type="FixedString" value="c167e516-45d0-46f4-9bc7-4bf59577ede4"/>
 					<attribute id="Name" type="LSString" value=""/>
 					<attribute id="ParentTemplateId" type="FixedString" value="4ffd5c4b-4c56-4f05-a228-a33754bb1806"/>
-					<attribute id="Stats" type="FixedString" value="OBJ_Scroll_Maelstrom"/>
+					<attribute id="Stats" type="FixedString" value="OBJ_Scroll_Maelstrom_5e"/>
 					<attribute id="Type" type="FixedString" value="item"/>
 					<attribute id="_OriginalFileVersion_" type="int64" value="144115203108241810"/>
 					<children>

@@ -6,12 +6,12 @@
 			<children>
 				<node id="GameObjects">
 					<attribute id="DisplayName" type="TranslatedString" handle="908f0b63-5672-4e29-ba7b-f0e8e01cb560" version="1"/>
-					<attribute id="Icon" type="FixedString" value="Item_LOOT_SCROLL_LightningLure"/>
+					<attribute id="Icon" type="FixedString" value="Item_LOOT_SCROLL_LightningLure_5e"/>
 					<attribute id="LevelName" type="FixedString" value=""/>
 					<attribute id="MapKey" type="FixedString" value="ee9a047e-dd38-47e4-959d-4e4ee42b52b0"/>
-					<attribute id="Name" type="LSString" value="LOOT_SCROLL_LightningLure"/>
+					<attribute id="Name" type="LSString" value="LOOT_SCROLL_LightningLure_5e"/>
 					<attribute id="ParentTemplateId" type="FixedString" value="4ffd5c4b-4c56-4f05-a228-a33754bb1806"/>
-					<attribute id="Stats" type="FixedString" value="OBJ_Scroll_LightningLure"/>
+					<attribute id="Stats" type="FixedString" value="OBJ_Scroll_LightningLure_5e"/>
 					<attribute id="Type" type="FixedString" value="item"/>
 					<attribute id="_OriginalFileVersion_" type="int64" value="144115203108241810"/>
 					<children>

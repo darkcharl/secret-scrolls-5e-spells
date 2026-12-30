@@ -6,12 +6,12 @@
 			<children>
 				<node id="GameObjects">
 					<attribute id="DisplayName" type="TranslatedString" handle="fcf7177f-0362-424a-b456-8a5c79598b6e" version="1"/>
-					<attribute id="Icon" type="FixedString" value="Item_LOOT_SCROLL_Catnap"/>
+					<attribute id="Icon" type="FixedString" value="Item_LOOT_SCROLL_Catnap_5e"/>
 					<attribute id="LevelName" type="FixedString" value=""/>
 					<attribute id="MapKey" type="FixedString" value="5d159ec1-77ba-4692-be8b-aa1aa2b0cfa0"/>
-					<attribute id="Name" type="LSString" value="LOOT_SCROLL_Catnap"/>
+					<attribute id="Name" type="LSString" value="LOOT_SCROLL_Catnap_5e"/>
 					<attribute id="ParentTemplateId" type="FixedString" value="4ffd5c4b-4c56-4f05-a228-a33754bb1806"/>
-					<attribute id="Stats" type="FixedString" value="OBJ_Scroll_Catnap"/>
+					<attribute id="Stats" type="FixedString" value="OBJ_Scroll_Catnap_5e"/>
 					<attribute id="Type" type="FixedString" value="item"/>
 					<attribute id="_OriginalFileVersion_" type="int64" value="144115203108241810"/>
 					<children>

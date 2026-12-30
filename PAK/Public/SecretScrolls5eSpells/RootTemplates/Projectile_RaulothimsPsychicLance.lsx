@@ -6,12 +6,12 @@
 			<children>
 				<node id="GameObjects">
 					<attribute id="DisplayName" type="TranslatedString" handle="3048fc3f-602b-4812-be0b-6a561e775c11" version="1"/>
-					<attribute id="Icon" type="FixedString" value="Item_LOOT_SCROLL_RaulothimsPsychicLance"/>
+					<attribute id="Icon" type="FixedString" value="Item_LOOT_SCROLL_RaulothimsPsychicLance_5e"/>
 					<attribute id="LevelName" type="FixedString" value=""/>
 					<attribute id="MapKey" type="FixedString" value="8eb8e132-6e94-4caf-ab98-b51ad37df999"/>
-					<attribute id="Name" type="LSString" value="LOOT_SCROLL_RaulothimsPsychicLance"/>
+					<attribute id="Name" type="LSString" value="LOOT_SCROLL_RaulothimsPsychicLance_5e"/>
 					<attribute id="ParentTemplateId" type="FixedString" value="4ffd5c4b-4c56-4f05-a228-a33754bb1806"/>
-					<attribute id="Stats" type="FixedString" value="OBJ_Scroll_RaulothimsPsychicLance"/>
+					<attribute id="Stats" type="FixedString" value="OBJ_Scroll_RaulothimsPsychicLance_5e"/>
 					<attribute id="Type" type="FixedString" value="item"/>
 					<attribute id="_OriginalFileVersion_" type="int64" value="144115203108241810"/>
 					<children>

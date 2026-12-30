@@ -6,12 +6,12 @@
 			<children>
 				<node id="GameObjects">
 					<attribute id="DisplayName" type="TranslatedString" handle="0172fb1a-e01a-422d-a306-bf59055bd8f7" version="1"/>
-					<attribute id="Icon" type="FixedString" value="Item_LOOT_SCROLL_EnemiesAbound"/>
+					<attribute id="Icon" type="FixedString" value="Item_LOOT_SCROLL_EnemiesAbound_5e"/>
 					<attribute id="LevelName" type="FixedString" value=""/>
 					<attribute id="MapKey" type="FixedString" value="2c9fabaf-9b6c-4cc8-9a2c-7efc603d589c"/>
-					<attribute id="Name" type="LSString" value="LOOT_SCROLL_EnemiesAbound"/>
+					<attribute id="Name" type="LSString" value="LOOT_SCROLL_EnemiesAbound_5e"/>
 					<attribute id="ParentTemplateId" type="FixedString" value="4ffd5c4b-4c56-4f05-a228-a33754bb1806"/>
-					<attribute id="Stats" type="FixedString" value="OBJ_Scroll_EnemiesAbound"/>
+					<attribute id="Stats" type="FixedString" value="OBJ_Scroll_EnemiesAbound_5e"/>
 					<attribute id="Type" type="FixedString" value="item"/>
 					<attribute id="_OriginalFileVersion_" type="int64" value="144115203108241810"/>
 					<children>

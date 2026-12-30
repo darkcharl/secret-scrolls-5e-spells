@@ -6,12 +6,12 @@
 			<children>
 				<node id="GameObjects">
 					<attribute id="DisplayName" type="TranslatedString" handle="943df7e8-9c44-4d04-890a-aeb18f58063d" version="1"/>
-					<attribute id="Icon" type="FixedString" value="Item_LOOT_SCROLL_SummonBeholderkin"/>
+					<attribute id="Icon" type="FixedString" value="Item_LOOT_SCROLL_SummonBeholderkin_5e"/>
 					<attribute id="LevelName" type="FixedString" value=""/>
 					<attribute id="MapKey" type="FixedString" value="6406e599-b474-418d-ba18-649fa0ee30b6"/>
 					<attribute id="Name" type="LSString" value=""/>
 					<attribute id="ParentTemplateId" type="FixedString" value="4ffd5c4b-4c56-4f05-a228-a33754bb1806"/>
-					<attribute id="Stats" type="FixedString" value="OBJ_Scroll_SummonBeholderkin"/>
+					<attribute id="Stats" type="FixedString" value="OBJ_Scroll_SummonBeholderkin_5e"/>
 					<attribute id="Type" type="FixedString" value="item"/>
 					<attribute id="_OriginalFileVersion_" type="int64" value="144115203108241810"/>
 					<children>

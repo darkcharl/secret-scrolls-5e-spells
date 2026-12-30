@@ -6,12 +6,12 @@
 			<children>
 				<node id="GameObjects">
 					<attribute id="DisplayName" type="TranslatedString" handle="9db1c05a-b2d2-472d-8fc5-d54bb011fd0e" version="1"/>
-					<attribute id="Icon" type="FixedString" value="Item_LOOT_SCROLL_KineticJaunt"/>
+					<attribute id="Icon" type="FixedString" value="Item_LOOT_SCROLL_KineticJaunt_5e"/>
 					<attribute id="LevelName" type="FixedString" value=""/>
 					<attribute id="MapKey" type="FixedString" value="be95823e-6ccf-4267-8524-890d06e25dbe"/>
-					<attribute id="Name" type="LSString" value="LOOT_SCROLL_KineticJaunt"/>
+					<attribute id="Name" type="LSString" value="LOOT_SCROLL_KineticJaunt_5e"/>
 					<attribute id="ParentTemplateId" type="FixedString" value="4ffd5c4b-4c56-4f05-a228-a33754bb1806"/>
-					<attribute id="Stats" type="FixedString" value="OBJ_Scroll_KineticJaunt"/>
+					<attribute id="Stats" type="FixedString" value="OBJ_Scroll_KineticJaunt_5e"/>
 					<attribute id="Type" type="FixedString" value="item"/>
 					<attribute id="_OriginalFileVersion_" type="int64" value="144115203108241810"/>
 					<children>

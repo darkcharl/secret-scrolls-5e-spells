@@ -11,7 +11,7 @@
 					<attribute id="MapKey" type="FixedString" value="6a2dac83-6b50-4217-930d-e34fa1f8004c"/>
 					<attribute id="Name" type="LSString" value=""/>
 					<attribute id="ParentTemplateId" type="FixedString" value="4ffd5c4b-4c56-4f05-a228-a33754bb1806"/>
-					<attribute id="Stats" type="FixedString" value="OBJ_Scroll_WitherAndBloom"/>
+					<attribute id="Stats" type="FixedString" value="OBJ_Scroll_WitherAndBloom_5e"/>
 					<attribute id="Type" type="FixedString" value="item"/>
 					<attribute id="_OriginalFileVersion_" type="int64" value="144115203108241810"/>
 					<children>

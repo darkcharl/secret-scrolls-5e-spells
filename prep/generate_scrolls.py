@@ -20,11 +20,11 @@ def prepare_object(t, spell):
         if scroll_attribute['@id'] == 'DisplayName':
             scroll_attribute['@handle'] = str(uuid.uuid4())
         elif scroll_attribute['@id'] == 'Icon':
-            scroll_attribute['@value'] = f"Item_LOOT_SCROLL_{short_spell_name(spell)}"
+            scroll_attribute['@value'] = f"Item_LOOT_SCROLL_{short_spell_name(spell)}_5e"
         elif scroll_attribute['@id'] == 'MapKey':
             scroll_attribute['@value'] = str(uuid.uuid4())
         elif scroll_attribute['@id'] == 'Stats':
-            scroll_attribute['@value'] = f"OBJ_Scroll_{short_spell_name(spell)}"
+            scroll_attribute['@value'] = f"OBJ_Scroll_{short_spell_name(spell)}_5e"
     for action_block in scroll['children']['node']['children']['node']:
         # action = action_block['attribute']
         for action_attribute in action_block['children']['node']['attribute']:
@@ -58,7 +58,7 @@ def compile_item(xml, spell):
         raise Exception(f"no uuid found for {spell}")
     name = short_spell_name(spell)
     s = textwrap.dedent(f"""\
-        new entry "OBJ_Scroll_{name}"
+        new entry "OBJ_Scroll_{name}_5e"
         type "Object"
         using "_MagicScroll"
         data "RootTemplate" "{uuid}"

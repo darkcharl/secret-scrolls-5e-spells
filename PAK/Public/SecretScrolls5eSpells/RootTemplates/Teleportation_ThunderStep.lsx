@@ -6,12 +6,12 @@
 			<children>
 				<node id="GameObjects">
 					<attribute id="DisplayName" type="TranslatedString" handle="7d03a92e-f97d-4fcd-a541-6e043d2f4918" version="1"/>
-					<attribute id="Icon" type="FixedString" value="Item_LOOT_SCROLL_ThunderStep"/>
+					<attribute id="Icon" type="FixedString" value="Item_LOOT_SCROLL_ThunderStep_5e"/>
 					<attribute id="LevelName" type="FixedString" value=""/>
 					<attribute id="MapKey" type="FixedString" value="28a94ea3-82a5-4995-8530-414e7ed4e0ae"/>
-					<attribute id="Name" type="LSString" value="LOOT_SCROLL_ThunderStep"/>
+					<attribute id="Name" type="LSString" value="LOOT_SCROLL_ThunderStep_5e"/>
 					<attribute id="ParentTemplateId" type="FixedString" value="4ffd5c4b-4c56-4f05-a228-a33754bb1806"/>
-					<attribute id="Stats" type="FixedString" value="OBJ_Scroll_ThunderStep"/>
+					<attribute id="Stats" type="FixedString" value="OBJ_Scroll_ThunderStep_5e"/>
 					<attribute id="Type" type="FixedString" value="item"/>
 					<attribute id="_OriginalFileVersion_" type="int64" value="144115203108241810"/>
 					<children>
