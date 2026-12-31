@@ -1,0 +1,15 @@
+# Scripts
+*.sh text eol=lf
+*.py text eol=lf
+
+# Game files: Windows line endings
+*.lsx text eol=crlf
+*.txt text eol=crlf
+*.xml text eol=crlf
+
+# Never convert
+*.pak binary
+*.lsf binary
+*.loca binary
+*.dds binary
+*.DDS binary

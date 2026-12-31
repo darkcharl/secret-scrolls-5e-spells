@@ -1,3 +1,4 @@
 release/*.zip
 prep/source/
 prep/5eSpells.txt
+__pycache__/
