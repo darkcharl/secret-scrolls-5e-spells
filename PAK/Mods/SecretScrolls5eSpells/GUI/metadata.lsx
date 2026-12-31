@@ -297,16 +297,6 @@
 							</children>
 						</node>							
 						<node id="Object">
-							<attribute id="MapKey" type="FixedString" value="SecretScrolls5eSpells/Patch7PAK/Public/Game/GUI/Assets/Tooltips/ItemIcons/Item_LOOT_SCROLL_FortunesFavor.DDS" />
-							<children>
-								<node id="entries">
-									<attribute id="h" type="int16" value="380" />
-									<attribute id="mipcount" type="int8" value="1" />
-									<attribute id="w" type="int16" value="380" />
-								</node>
-							</children>
-						</node>							
-						<node id="Object">
 							<attribute id="MapKey" type="FixedString" value="SecretScrolls5eSpells/Patch7PAK/Public/Game/GUI/Assets/Tooltips/ItemIcons/Item_LOOT_SCROLL_Frostbite_5e.DDS" />
 							<children>
 								<node id="entries">
@@ -318,26 +308,6 @@
 						</node>							
 						<node id="Object">
 							<attribute id="MapKey" type="FixedString" value="SecretScrolls5eSpells/Patch7PAK/Public/Game/GUI/Assets/Tooltips/ItemIcons/Item_LOOT_SCROLL_FrostFingers_5e.DDS" />
-							<children>
-								<node id="entries">
-									<attribute id="h" type="int16" value="380" />
-									<attribute id="mipcount" type="int8" value="1" />
-									<attribute id="w" type="int16" value="380" />
-								</node>
-							</children>
-						</node>							
-						<node id="Object">
-							<attribute id="MapKey" type="FixedString" value="SecretScrolls5eSpells/Patch7PAK/Public/Game/GUI/Assets/Tooltips/ItemIcons/Item_LOOT_SCROLL_GiftOfAlacrity.DDS" />
-							<children>
-								<node id="entries">
-									<attribute id="h" type="int16" value="380" />
-									<attribute id="mipcount" type="int8" value="1" />
-									<attribute id="w" type="int16" value="380" />
-								</node>
-							</children>
-						</node>							
-						<node id="Object">
-							<attribute id="MapKey" type="FixedString" value="SecretScrolls5eSpells/Patch7PAK/Public/Game/GUI/Assets/Tooltips/ItemIcons/Item_LOOT_SCROLL_GravitySinkhole.DDS" />
 							<children>
 								<node id="entries">
 									<attribute id="h" type="int16" value="380" />
@@ -467,16 +437,6 @@
 							</children>
 						</node>							
 						<node id="Object">
-							<attribute id="MapKey" type="FixedString" value="SecretScrolls5eSpells/Patch7PAK/Public/Game/GUI/Assets/Tooltips/ItemIcons/Item_LOOT_SCROLL_MagnifyGravity.DDS" />
-							<children>
-								<node id="entries">
-									<attribute id="h" type="int16" value="380" />
-									<attribute id="mipcount" type="int8" value="1" />
-									<attribute id="w" type="int16" value="380" />
-								</node>
-							</children>
-						</node>							
-						<node id="Object">
 							<attribute id="MapKey" type="FixedString" value="SecretScrolls5eSpells/Patch7PAK/Public/Game/GUI/Assets/Tooltips/ItemIcons/Item_LOOT_SCROLL_MaximiliansEarthenGrasp_5e.DDS" />
 							<children>
 								<node id="entries">
@@ -587,36 +547,6 @@
 							</children>
 						</node>							
 						<node id="Object">
-							<attribute id="MapKey" type="FixedString" value="SecretScrolls5eSpells/Patch7PAK/Public/Game/GUI/Assets/Tooltips/ItemIcons/Item_LOOT_SCROLL_PulseWave.DDS" />
-							<children>
-								<node id="entries">
-									<attribute id="h" type="int16" value="380" />
-									<attribute id="mipcount" type="int8" value="1" />
-									<attribute id="w" type="int16" value="380" />
-								</node>
-							</children>
-						</node>							
-						<node id="Object">
-							<attribute id="MapKey" type="FixedString" value="SecretScrolls5eSpells/Patch7PAK/Public/Game/GUI/Assets/Tooltips/ItemIcons/Item_LOOT_SCROLL_RaiseDead.DDS" />
-							<children>
-								<node id="entries">
-									<attribute id="h" type="int16" value="380" />
-									<attribute id="mipcount" type="int8" value="1" />
-									<attribute id="w" type="int16" value="380" />
-								</node>
-							</children>
-						</node>							
-						<node id="Object">
-							<attribute id="MapKey" type="FixedString" value="SecretScrolls5eSpells/Patch7PAK/Public/Game/GUI/Assets/Tooltips/ItemIcons/Item_LOOT_SCROLL_RarysTelepathicBond.DDS" />
-							<children>
-								<node id="entries">
-									<attribute id="h" type="int16" value="380" />
-									<attribute id="mipcount" type="int8" value="1" />
-									<attribute id="w" type="int16" value="380" />
-								</node>
-							</children>
-						</node>							
-						<node id="Object">
 							<attribute id="MapKey" type="FixedString" value="SecretScrolls5eSpells/Patch7PAK/Public/Game/GUI/Assets/Tooltips/ItemIcons/Item_LOOT_SCROLL_RaulothimsPsychicLance_5e.DDS" />
 							<children>
 								<node id="entries">
@@ -628,16 +558,6 @@
 						</node>							
 						<node id="Object">
 							<attribute id="MapKey" type="FixedString" value="SecretScrolls5eSpells/Patch7PAK/Public/Game/GUI/Assets/Tooltips/ItemIcons/Item_LOOT_SCROLL_RimesBindingIce_5e.DDS" />
-							<children>
-								<node id="entries">
-									<attribute id="h" type="int16" value="380" />
-									<attribute id="mipcount" type="int8" value="1" />
-									<attribute id="w" type="int16" value="380" />
-								</node>
-							</children>
-						</node>							
-						<node id="Object">
-							<attribute id="MapKey" type="FixedString" value="SecretScrolls5eSpells/Patch7PAK/Public/Game/GUI/Assets/Tooltips/ItemIcons/Item_LOOT_SCROLL_SappingSting.DDS" />
 							<children>
 								<node id="entries">
 									<attribute id="h" type="int16" value="380" />
@@ -727,27 +647,7 @@
 							</children>
 						</node>							
 						<node id="Object">
-							<attribute id="MapKey" type="FixedString" value="SecretScrolls5eSpells/Patch7PAK/Public/Game/GUI/Assets/Tooltips/ItemIcons/Item_LOOT_SCROLL_Suggestion.DDS" />
-							<children>
-								<node id="entries">
-									<attribute id="h" type="int16" value="380" />
-									<attribute id="mipcount" type="int8" value="1" />
-									<attribute id="w" type="int16" value="380" />
-								</node>
-							</children>
-						</node>							
-						<node id="Object">
 							<attribute id="MapKey" type="FixedString" value="SecretScrolls5eSpells/Patch7PAK/Public/Game/GUI/Assets/Tooltips/ItemIcons/Item_LOOT_SCROLL_SummonBeast_5e.DDS" />
-							<children>
-								<node id="entries">
-									<attribute id="h" type="int16" value="380" />
-									<attribute id="mipcount" type="int8" value="1" />
-									<attribute id="w" type="int16" value="380" />
-								</node>
-							</children>
-						</node>							
-						<node id="Object">
-							<attribute id="MapKey" type="FixedString" value="SecretScrolls5eSpells/Patch7PAK/Public/Game/GUI/Assets/Tooltips/ItemIcons/Item_LOOT_SCROLL_SummonDraconicSpirit.DDS" />
 							<children>
 								<node id="entries">
 									<attribute id="h" type="int16" value="380" />
@@ -818,16 +718,6 @@
 						</node>							
 						<node id="Object">
 							<attribute id="MapKey" type="FixedString" value="SecretScrolls5eSpells/Patch7PAK/Public/Game/GUI/Assets/Tooltips/ItemIcons/Item_LOOT_SCROLL_TashasMindWhip_5e.DDS" />
-							<children>
-								<node id="entries">
-									<attribute id="h" type="int16" value="380" />
-									<attribute id="mipcount" type="int8" value="1" />
-									<attribute id="w" type="int16" value="380" />
-								</node>
-							</children>
-						</node>							
-						<node id="Object">
-							<attribute id="MapKey" type="FixedString" value="SecretScrolls5eSpells/Patch7PAK/Public/Game/GUI/Assets/Tooltips/ItemIcons/Item_LOOT_SCROLL_TemporalShunt.DDS" />
 							<children>
 								<node id="entries">
 									<attribute id="h" type="int16" value="380" />
@@ -1247,16 +1137,6 @@
 							</children>
 						</node>							
 						<node id="Object">
-							<attribute id="MapKey" type="FixedString" value="SecretScrolls5eSpells/Patch7PAK/Public/Game/GUI/Assets/ControllerUIIcons/items_png/Item_LOOT_SCROLL_FortunesFavor.DDS" />
-							<children>
-								<node id="entries">
-									<attribute id="h" type="int16" value="380" />
-									<attribute id="mipcount" type="int8" value="1" />
-									<attribute id="w" type="int16" value="380" />
-								</node>
-							</children>
-						</node>							
-						<node id="Object">
 							<attribute id="MapKey" type="FixedString" value="SecretScrolls5eSpells/Patch7PAK/Public/Game/GUI/Assets/ControllerUIIcons/items_png/Item_LOOT_SCROLL_Frostbite_5e.DDS" />
 							<children>
 								<node id="entries">
@@ -1268,26 +1148,6 @@
 						</node>							
 						<node id="Object">
 							<attribute id="MapKey" type="FixedString" value="SecretScrolls5eSpells/Patch7PAK/Public/Game/GUI/Assets/ControllerUIIcons/items_png/Item_LOOT_SCROLL_FrostFingers_5e.DDS" />
-							<children>
-								<node id="entries">
-									<attribute id="h" type="int16" value="380" />
-									<attribute id="mipcount" type="int8" value="1" />
-									<attribute id="w" type="int16" value="380" />
-								</node>
-							</children>
-						</node>							
-						<node id="Object">
-							<attribute id="MapKey" type="FixedString" value="SecretScrolls5eSpells/Patch7PAK/Public/Game/GUI/Assets/ControllerUIIcons/items_png/Item_LOOT_SCROLL_GiftOfAlacrity.DDS" />
-							<children>
-								<node id="entries">
-									<attribute id="h" type="int16" value="380" />
-									<attribute id="mipcount" type="int8" value="1" />
-									<attribute id="w" type="int16" value="380" />
-								</node>
-							</children>
-						</node>							
-						<node id="Object">
-							<attribute id="MapKey" type="FixedString" value="SecretScrolls5eSpells/Patch7PAK/Public/Game/GUI/Assets/ControllerUIIcons/items_png/Item_LOOT_SCROLL_GravitySinkhole.DDS" />
 							<children>
 								<node id="entries">
 									<attribute id="h" type="int16" value="380" />
@@ -1417,16 +1277,6 @@
 							</children>
 						</node>							
 						<node id="Object">
-							<attribute id="MapKey" type="FixedString" value="SecretScrolls5eSpells/Patch7PAK/Public/Game/GUI/Assets/ControllerUIIcons/items_png/Item_LOOT_SCROLL_MagnifyGravity.DDS" />
-							<children>
-								<node id="entries">
-									<attribute id="h" type="int16" value="380" />
-									<attribute id="mipcount" type="int8" value="1" />
-									<attribute id="w" type="int16" value="380" />
-								</node>
-							</children>
-						</node>							
-						<node id="Object">
 							<attribute id="MapKey" type="FixedString" value="SecretScrolls5eSpells/Patch7PAK/Public/Game/GUI/Assets/ControllerUIIcons/items_png/Item_LOOT_SCROLL_MaximiliansEarthenGrasp_5e.DDS" />
 							<children>
 								<node id="entries">
@@ -1537,36 +1387,6 @@
 							</children>
 						</node>							
 						<node id="Object">
-							<attribute id="MapKey" type="FixedString" value="SecretScrolls5eSpells/Patch7PAK/Public/Game/GUI/Assets/ControllerUIIcons/items_png/Item_LOOT_SCROLL_PulseWave.DDS" />
-							<children>
-								<node id="entries">
-									<attribute id="h" type="int16" value="380" />
-									<attribute id="mipcount" type="int8" value="1" />
-									<attribute id="w" type="int16" value="380" />
-								</node>
-							</children>
-						</node>							
-						<node id="Object">
-							<attribute id="MapKey" type="FixedString" value="SecretScrolls5eSpells/Patch7PAK/Public/Game/GUI/Assets/ControllerUIIcons/items_png/Item_LOOT_SCROLL_RaiseDead.DDS" />
-							<children>
-								<node id="entries">
-									<attribute id="h" type="int16" value="380" />
-									<attribute id="mipcount" type="int8" value="1" />
-									<attribute id="w" type="int16" value="380" />
-								</node>
-							</children>
-						</node>							
-						<node id="Object">
-							<attribute id="MapKey" type="FixedString" value="SecretScrolls5eSpells/Patch7PAK/Public/Game/GUI/Assets/ControllerUIIcons/items_png/Item_LOOT_SCROLL_RarysTelepathicBond.DDS" />
-							<children>
-								<node id="entries">
-									<attribute id="h" type="int16" value="380" />
-									<attribute id="mipcount" type="int8" value="1" />
-									<attribute id="w" type="int16" value="380" />
-								</node>
-							</children>
-						</node>							
-						<node id="Object">
 							<attribute id="MapKey" type="FixedString" value="SecretScrolls5eSpells/Patch7PAK/Public/Game/GUI/Assets/ControllerUIIcons/items_png/Item_LOOT_SCROLL_RaulothimsPsychicLance_5e.DDS" />
 							<children>
 								<node id="entries">
@@ -1578,16 +1398,6 @@
 						</node>							
 						<node id="Object">
 							<attribute id="MapKey" type="FixedString" value="SecretScrolls5eSpells/Patch7PAK/Public/Game/GUI/Assets/ControllerUIIcons/items_png/Item_LOOT_SCROLL_RimesBindingIce_5e.DDS" />
-							<children>
-								<node id="entries">
-									<attribute id="h" type="int16" value="380" />
-									<attribute id="mipcount" type="int8" value="1" />
-									<attribute id="w" type="int16" value="380" />
-								</node>
-							</children>
-						</node>							
-						<node id="Object">
-							<attribute id="MapKey" type="FixedString" value="SecretScrolls5eSpells/Patch7PAK/Public/Game/GUI/Assets/ControllerUIIcons/items_png/Item_LOOT_SCROLL_SappingSting.DDS" />
 							<children>
 								<node id="entries">
 									<attribute id="h" type="int16" value="380" />
@@ -1677,27 +1487,7 @@
 							</children>
 						</node>							
 						<node id="Object">
-							<attribute id="MapKey" type="FixedString" value="SecretScrolls5eSpells/Patch7PAK/Public/Game/GUI/Assets/ControllerUIIcons/items_png/Item_LOOT_SCROLL_Suggestion.DDS" />
-							<children>
-								<node id="entries">
-									<attribute id="h" type="int16" value="380" />
-									<attribute id="mipcount" type="int8" value="1" />
-									<attribute id="w" type="int16" value="380" />
-								</node>
-							</children>
-						</node>							
-						<node id="Object">
 							<attribute id="MapKey" type="FixedString" value="SecretScrolls5eSpells/Patch7PAK/Public/Game/GUI/Assets/ControllerUIIcons/items_png/Item_LOOT_SCROLL_SummonBeast_5e.DDS" />
-							<children>
-								<node id="entries">
-									<attribute id="h" type="int16" value="380" />
-									<attribute id="mipcount" type="int8" value="1" />
-									<attribute id="w" type="int16" value="380" />
-								</node>
-							</children>
-						</node>							
-						<node id="Object">
-							<attribute id="MapKey" type="FixedString" value="SecretScrolls5eSpells/Patch7PAK/Public/Game/GUI/Assets/ControllerUIIcons/items_png/Item_LOOT_SCROLL_SummonDraconicSpirit.DDS" />
 							<children>
 								<node id="entries">
 									<attribute id="h" type="int16" value="380" />
@@ -1768,16 +1558,6 @@
 						</node>							
 						<node id="Object">
 							<attribute id="MapKey" type="FixedString" value="SecretScrolls5eSpells/Patch7PAK/Public/Game/GUI/Assets/ControllerUIIcons/items_png/Item_LOOT_SCROLL_TashasMindWhip_5e.DDS" />
-							<children>
-								<node id="entries">
-									<attribute id="h" type="int16" value="380" />
-									<attribute id="mipcount" type="int8" value="1" />
-									<attribute id="w" type="int16" value="380" />
-								</node>
-							</children>
-						</node>							
-						<node id="Object">
-							<attribute id="MapKey" type="FixedString" value="SecretScrolls5eSpells/Patch7PAK/Public/Game/GUI/Assets/ControllerUIIcons/items_png/Item_LOOT_SCROLL_TemporalShunt.DDS" />
 							<children>
 								<node id="entries">
 									<attribute id="h" type="int16" value="380" />
